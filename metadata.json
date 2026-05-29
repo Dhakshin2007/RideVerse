@@ -1,0 +1,10 @@
+{
+  "name": "RideVerse",
+  "description": "A smarter, safer, and transparent alternative to Uber. Premium MVP ride-hailing platform.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
